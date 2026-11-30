@@ -6,7 +6,7 @@ Code work, delivery workflow, and technical review skills.
 
 | Belt | Skills (typical) |
 |------|------------------|
-| **Story** | `grill-tdd`, `tdd`, `ponytail`, `to-issues`, `submit-github-pr`, `code-handoff`, `feature-video-evidence`, `jira-close-story` |
+| **Story** | `grill-tdd`, `tdd`, `ponytail`, `to-issues`, `submit-github-pr`, `code-handoff`, `feature-video-evidence`, `jira-write-ticket`, `jira-close-story` |
 | **Bug** | `diagnose`, `ponytail` — via [`/ss-bug-fix`](../../commands/ss-bug-fix.md) |
 | **Initiative** | `wayfinder`, `major-feature-roadmap`, `arch-plan`, `ui-ux-planner`, `security-plan`, `app-map` |
 | **Ship** | (productivity) `anti-slop`, `release-distribution`, `release-marketing` |
@@ -45,6 +45,7 @@ Commands: type **`ss`** — daily Story [`/ss-flow`](../../commands/ss-flow.md);
 - **[jest-react-testing](./jest-react-testing/SKILL.md)** — Jest + React Testing Library (link when consumer uses React; not default ss-flow load).
 - **[testing-expert](./testing-expert/SKILL.md)** — Optional reference encyclopedia; **not** in **`ss-*`** flow (`tdd` + stack skill instead).
 - **[jira-close-story](./jira-close-story/SKILL.md)** — Close Jira stories and reset harness state (MCP).
+- **[jira-write-ticket](./jira-write-ticket/SKILL.md)** — Write and create a bug/story/task in the team's own ticket style under the right epic (MCP). Ad hoc: no `ss-*` command; attach it from the Orchestrator composer or ask for it by name.
 - **[major-feature-roadmap](./major-feature-roadmap/SKILL.md)** — Multi-epic initiative planning with story map, initiative spec, and Jira epic/story publish via MCP.
 - **[ponytail](./ponytail/SKILL.md)** — Lazy senior dev: YAGNI ladder, stdlib first, shortest diff ([upstream](https://github.com/DietrichGebert/ponytail)). Wired into **`/ss-implement`**.
 - **[peer-review](./peer-review/SKILL.md)** — Review a colleague's PR: intent, code around the diff, severity-ranked comments posted only on a go (`/ss-peer-review`).

@@ -107,6 +107,7 @@ git submodule add https://github.com/wiscodes-wordpress/skillsync.git .cursor/ve
 | `submit-github-pr` | `/ss-submit-pr` |
 | `code-handoff` | `/ss-handoff` (optional; human walkthrough before PR) |
 | `feature-video-evidence` | `/ss-feature-evidence` (after `/ss-security-audit`; Playwright clip + watch card) |
+| `jira-write-ticket` | Ad hoc (no `ss-*` command): ask for it by name, or attach it from the Orchestrator composer |
 | `jira-close-story` | `/ss-close-story` |
 | `to-issues` | `/ss-to-issues` (optional Story slice publish) |
 | `major-feature-roadmap` | `/ss-roadmap` draft |
